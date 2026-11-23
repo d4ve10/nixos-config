@@ -315,7 +315,9 @@ in
     dconf.enable = true;
     nix-ld = {
       enable = true;
-      libraries = [];
+      libraries = with pkgs; [
+        pcsclite
+      ];
     };
     gnupg.agent = {
       enable = true;
