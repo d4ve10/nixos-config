@@ -153,7 +153,6 @@ in
       adwaita-icon-theme # Icons for GTK apps
       age # Encryption Tool
       ansible # Automation
-      appimage-run # Runs AppImages on NixOS
       btop # Resource Manager
       cifs-utils # Samba
       cacert # CA Certificates
@@ -333,6 +332,15 @@ in
       extraConfig = ''
         AddKeysToAgent yes
       '';
+    };
+    appimage = {
+      enable = true;
+      binfmt = true;
+      package = pkgs.appimage-run.override {
+        extraPkgs = pkgs: with pkgs; [
+          libgpg-error
+        ];
+      };
     };
   };
 
