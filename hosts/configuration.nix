@@ -132,6 +132,7 @@ in
       postman # API Testing
       python3 # Python
       rustup # Rust
+      scrcpy # Android Screen Mirroring
       uv # Python Project Manager
 
       # Networking
@@ -171,6 +172,7 @@ in
       kcolorchooser # Color Picker
       killall # Process Killer
       konsole # Terminal Emulator
+      lazydocker # Docker TUI
       libcec # HDMI-CEC
       linux-firmware # Proprietary Hardware Blob
       lshw # Hardware Config
