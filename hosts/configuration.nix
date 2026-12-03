@@ -216,7 +216,7 @@ in
 
       # Office & Productivity
       joplin-desktop # Notes
-      libreoffice-qt6-fresh # Office
+      libreoffice-qt # Office
       obsidian # Notes
 
       # File Management
@@ -250,7 +250,6 @@ in
       rustdesk-flutter # Remote Desktop
       signal-desktop # Chat
       simple-scan # Scanning
-      solaar # Logitech Unifying Receiver
       thunderbird # Email
       trayscale # Tray Icon
       vscode # Code Editor
@@ -284,7 +283,7 @@ in
 
   # Enable Logitech Unifying Receiver
   hardware.logitech.wireless.enable = true;
-  hardware.logitech.wireless.enableGraphical = true;
+  programs.solaar.enable = true;
 
   # Enable Flipper Zero
   hardware.flipperzero.enable = true;

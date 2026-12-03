@@ -13,7 +13,6 @@
         support32Bit = true;
       };
       pulse.enable = true;
-      jack.enable = true;
       extraLadspaPackages = with pkgs; [
         rnnoise-plugin
       ];

@@ -50,6 +50,7 @@ with lib;
 
     home-manager.users.${vars.user} = {
       home.pointerCursor = {
+        enable = true;
         x11.enable = true;
         name = "breeze_cursors";
         size = 24;
@@ -60,6 +61,7 @@ with lib;
       home.file."/home/${vars.user}/.config/gtk-4.0/settings.ini".force = lib.mkForce true;
       gtk = {
         enable = true;
+        gtk4.theme = null;
         theme.name = "Breeze";
         iconTheme.name = "breeze-dark";
         cursorTheme = {
